@@ -1,0 +1,6 @@
+{
+  "name": "Cash Tally",
+  "description": "Smart cash calculator and denomination tally app for shopkeepers and cashiers with offline history, bundle counter, and cash slip generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
